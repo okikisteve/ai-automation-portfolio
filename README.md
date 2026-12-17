@@ -10,6 +10,8 @@ I design practical, auditable automation workflows that help businesses capture 
 
 ## AI Video Production & Creative Media
 
+**[Omnify AI — TikTok video showcase](https://www.tiktok.com/@omnifyai)** — creator-reported fashion advertising, business promotional videos and cinematic storytelling. Individual video playback has not been independently verified.
+
 **[Explore the creative media portfolio](creative-media-portfolio/README.md)** — fashion runway and commercial advertising projects (creator-reported; public video links pending), entertainment portfolio websites, published fashion graphics, creative writing and AI-assisted production. Tools used include Runway, Google Veo 3, HeyGen and Higgsfield.
 
 ## Verified Technical Evidence

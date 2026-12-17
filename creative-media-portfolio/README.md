@@ -8,13 +8,25 @@ I develop visual concepts, advertising content, scripts and multimedia websites.
 
 **[Watch Omnify AI on TikTok (@omnifyai)](https://www.tiktok.com/@omnifyai)**
 
-The creator identifies this profile as a showcase for fashion runway advertising, Iyere Projects Limited promotional videos, and cinematic storytelling, including content also produced for YouTube. Individual video URLs and playback have not yet been independently verified. The link leads to the profile, not a particular video.
+My Omnify AI showcase brings together fashion advertising, construction education and narrative-led digital video, including storytelling content also produced for YouTube.
+
+### Featured videos
+
+| Video | Creative focus | Watch |
+| --- | --- | --- |
+| Florena — fashion runway advertisement | Fashion advertising and brand storytelling | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7624443477694090514) |
+| Cinematic storytelling video | Narrative-driven short-form content | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7630662187542990087) |
+| Iyere Projects Limited — plumbing | Educational construction content for the company's Instagram page | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7634631110311562504) |
+| Iyere Projects Limited — foundation of plumbing | Technical education and construction content marketing | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7631223884095737106) |
+| AI-generative storytelling video | Generative AI-assisted narrative video | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7643175897947786504) |
+
+The video titles and descriptions above are creator-supplied. The direct links are supplied by the creator; independent playback and availability have not been verified.
 
 ## Selected creative projects
 
 | Project | Creative focus | Evidence / availability |
 | --- | --- | --- |
-| Florena fashion runway advertisement | Fashion advertising, runway-inspired visual storytelling and AI-assisted video production | Creator-reported project; public video link not yet supplied |
+| Florena fashion runway advertisement | Fashion advertising, runway-inspired visual storytelling and AI-assisted video production | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7624443477694090514) |
 | CAZCABEL — BE ACTIVE | Promotional advertising, scripting and brand messaging | Creator-reported project; public video link not yet supplied |
 | Michael Udeoji — actor portfolio | Personal branding, casting presentation and multimedia website development | [Documented case study](../projects/actor-portfolio-website.md) |
 | Ebisan Arayi — actor portfolio | Actor branding, visual storytelling and multimedia website development | Creator-reported project; public website verification pending |
@@ -48,7 +60,7 @@ Creator-reported hands-on AI media tools: Runway, Google Veo 3, HeyGen and Higgs
 
 ## Evidence and permissions
 
-This page distinguishes repository-backed examples from creator-reported projects. No campaign performance metrics, client endorsement, verified public video releases or humanitarian field experience are claimed. Client footage, proprietary assets and private source files are not uploaded. Public video and website links can be added after verification and permission to showcase the work.
+This page distinguishes repository-backed examples from creator-reported projects. No campaign performance metrics, client endorsement, verified public video releases or humanitarian field experience are claimed. Client footage, proprietary assets and private source files are not uploaded. The five direct TikTok links are provided with creator approval; playback has not been independently verified. Additional media and website links may be added after verification and permission.
 
 [Main professional portfolio](../README.md) · [GitHub profile](https://github.com/okikisteve)
 

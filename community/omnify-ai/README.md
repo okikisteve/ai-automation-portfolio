@@ -40,6 +40,10 @@ The initiative combines business-process discovery, hands-on workflow demonstrat
 
 The session can be adapted for non-technical participants, using plain language and low-cost tools where feasible.
 
+## Interactive demonstration lab
+
+[Explore the published demo lab](demo/README.md) for a self-contained website, three deterministic business workflows, synthetic inputs, and two inactive n8n templates (manual and authenticated webhook). Eight decision-engine checks passed before publication. The website is not yet hosted and the workflows have not been imported into a live n8n instance. No model calls or external actions are performed.
+
 ## Demonstration library
 
 The pilot would build on existing portfolio examples, rather than claim new deployments.

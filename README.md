@@ -8,6 +8,25 @@ I design practical, auditable automation workflows that help businesses capture 
 
 **Based in Lagos, Nigeria | Open to global remote and contract opportunities**
 
+## Start here — portfolio navigation
+
+| Area | Selected evidence |
+| --- | --- |
+| Community AI adoption | [Omnify AI community initiative](community/omnify-ai/README.md) — proposed pilot and impact framework |
+| AI agent development and safety | [Booking action policy gate](examples/agent-action-gate/README.md) — synthetic decisions and human approval |
+| Business process automation | [Lead intake](examples/real-estate-lead-intake/README.md) and [quotation cost controls](examples/quotation-cost-controls/README.md) |
+| Enterprise automation and reporting | [12-module simulation](projects/enterprise-it-operations-simulation.md) and [executive reporting prototype](projects/executive-operations-dashboard.md) |
+| Reliable integrations | [Webhook delivery decision demo](examples/reliable-webhook-delivery/README.md) |
+| AI creative production | [Creative media portfolio](creative-media-portfolio/README.md) and [writing samples](creative-writing-portfolio/README.md) |
+
+## Omnify AI — Practical AI for African Small Businesses
+
+[Read the proposed community initiative](community/omnify-ai/README.md). The plan combines practical AI education, hands-on automation demonstrations, privacy and security awareness, and a framework for measuring participant learning and business adoption.
+
+**Proposed pilot:** Lagos, Nigeria; up to five businesses and 20 learners over 30 days. This is a planning-stage initiative, not a claim of delivered training, external partnership, funding or measured impact.
+
+**Professional availability:** Open to global remote employment, AI automation consulting, workflow implementation projects, and responsible AI education collaborations.
+
 ## AI Video Production & Creative Media
 
 **[Omnify AI — TikTok video showcase](https://www.tiktok.com/@omnifyai)** — [five featured video samples](https://github.com/okikisteve/ai-automation-portfolio/blob/main/creative-media-portfolio/README.md#featured-videos), spanning fashion runway advertising, construction education and generative AI storytelling. Direct video links and descriptions are creator-supplied; independent playback verification is pending.
@@ -131,6 +150,8 @@ The [executive reporting prototype](projects/executive-operations-dashboard.md) 
 **Reliability focus:** I am expanding my production automation practice to include systematic input validation, error workflows, retry/backoff policies, duplicate prevention, monitoring and recovery. These are **areas for further implementation**, not claims that every portfolio workflow already includes them.
 
 ## Certificates & Professional Learning
+
+**Responsible AI focus:** threat modeling, human-in-the-loop decision-making, least-privilege access, data minimization and safe automation design. The [agent-action gate demonstration](examples/agent-action-gate/README.md) illustrates a practical approval safeguard. Credential and training statuses below are retained as documented; no new certificate or credential verification is asserted.
 
 - **AI Security University — Threat Modeling AI Systems:** completion reported 30 November 2026; credential link pending verification.
 

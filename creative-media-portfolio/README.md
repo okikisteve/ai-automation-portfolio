@@ -4,6 +4,12 @@ Lagos, Nigeria · Open to remote creative production and social content opportun
 
 I develop visual concepts, advertising content, scripts and multimedia websites. My approach combines creative direction, audience awareness, AI-assisted production and iterative human review.
 
+## Omnify AI — short-form video showcase
+
+**[Watch Omnify AI on TikTok (@omnifyai)](https://www.tiktok.com/@omnifyai)**
+
+The creator identifies this profile as a showcase for fashion runway advertising, Iyere Projects Limited promotional videos, and cinematic storytelling, including content also produced for YouTube. Individual video URLs and playback have not yet been independently verified. The link leads to the profile, not a particular video.
+
 ## Selected creative projects
 
 | Project | Creative focus | Evidence / availability |

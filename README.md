@@ -19,6 +19,8 @@ I design practical, auditable automation workflows that help businesses capture 
 | Reliable integrations | [Webhook delivery decision demo](examples/reliable-webhook-delivery/README.md) |
 | AI creative production | [Creative media portfolio](creative-media-portfolio/README.md) and [writing samples](creative-writing-portfolio/README.md) |
 
+**New: [Omnify AI interactive demonstration lab](community/omnify-ai/demo/README.md)** — static website source, three business decision engines, synthetic inputs and inactive n8n templates. Eight additional decision-engine checks passed; live hosting, n8n execution and AI integration remain pending.
+
 ## Omnify AI — Practical AI for African Small Businesses
 
 [Read the proposed community initiative](community/omnify-ai/README.md). The plan combines practical AI education, hands-on automation demonstrations, privacy and security awareness, and a framework for measuring participant learning and business adoption.

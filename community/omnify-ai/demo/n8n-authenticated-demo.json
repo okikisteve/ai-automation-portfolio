@@ -1,0 +1,85 @@
+{
+  "name": "Omnify AI — Authenticated synthetic demo API",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "omnify-ai-synthetic-demo",
+        "responseMode": "responseNode",
+        "authentication": "headerAuth",
+        "options": {}
+      },
+      "id": "21825645-e462-4f2c-a470-eaf3037313e3",
+      "name": "Authenticated Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "63edb4ba-7485-4c9a-aaf6-6bd742cc23dd",
+      "notes": "Assign a new Header Auth credential in n8n before testing. Synthetic data only."
+    },
+    {
+      "parameters": {
+        "jsCode": "const txt=v=>typeof v===\"string\"?v.trim():\"\";\nfunction qualifyLead({business,service,budget,consent}={}){\n const b=txt(business),s=txt(service),n=Number(budget);\n if(!b||b.length>100||![\"Customer support\",\"Sales follow-up\",\"Reporting\",\"Workflow automation\"].includes(s)||String(budget??\"\").trim()===\"\"||!Number.isFinite(n)||n<0||n>1e9)return {status:\"Invalid input\",next:\"Check the business name, service and budget.\"};\n if(consent!==true)return {status:\"Hold — consent required\",next:\"Do not save or contact the lead.\"};\n const priority=n>=500000?\"High\":n>=150000?\"Standard\":\"Nurture\";\n return {status:\"Ready for human review\",priority,business:b,service:s,estimatedBudgetNGN:n,next:priority===\"High\"?\"Assign a discovery call for approval.\":\"Prepare a helpful follow-up for approval.\",externalAction:false};\n}\nfunction triageRequest({category,description,urgent,consent}={}){\n const d=txt(description);if(![\"Order\",\"Billing\",\"General\",\"Complaint\",\"Privacy/security\"].includes(category)||!d||d.length>500)return {status:\"Invalid input\",next:\"Choose a category and enter a short fictional request.\"};\n if(consent!==true)return {status:\"Hold — consent required\",next:\"Do not save or forward this request.\"};\n const priority=category===\"Privacy/security\"||urgent===true?\"Urgent\":category===\"Complaint\"||category===\"Billing\"?\"High\":\"Normal\";\n const queue={\"Order\":\"Sales support\",\"Billing\":\"Finance review\",\"General\":\"Customer care\",\"Complaint\":\"Customer care lead\",\"Privacy/security\":\"Security reviewer\"}[category];\n return {status:\"Ready for human review\",priority,queue,draft:category===\"Privacy/security\"?\"Thank you for reporting this concern. A designated reviewer should assess it securely.\":\"Thank you for contacting us. Our team will review your request and confirm the next steps.\",next:\"Review the suggested route and draft before taking any action.\",externalAction:false};\n}\nfunction summarizeOperations({received,closed,overdue,minutesBefore,minutesAfter}={}){\n const v=[received,closed,overdue,minutesBefore,minutesAfter],n=v.map(Number);\n if(v.some(x=>String(x??\"\").trim()===\"\")||n.some(x=>!Number.isFinite(x)||x<0||x>1e9)||n.slice(0,3).some(x=>!Number.isInteger(x))||n[1]>n[0]||n[2]>n[0]-n[1]||n[3]<=0)return {status:\"Invalid input\",next:\"Use non-negative figures; closed plus overdue cannot exceed received; baseline time must be positive.\"};\n const [r,c,o,b,a]=n,open=r-c,rate=r?Math.round(c/r*1000)/10:null,change=Math.round((b-a)*10)/10;\n return {status:\"Draft report — human review required\",received:r,closed:c,open,overdue:o,completionRatePercent:rate,minutesSavedPerTask:change,estimatedHoursSavedAcrossClosedTasks:Math.round(change*c/60*100)/100,next:o>0?\"Review overdue tasks and confirm ownership.\":\"Review the report and validate baseline assumptions.\",externalAction:false};\n}\nfunction dispatch(input){if(!input||typeof input!==\"object\"||!input.payload||typeof input.payload!==\"object\"||Array.isArray(input.payload))return {status:\"Invalid input\",externalAction:false}; const f={lead:qualifyLead,support:triageRequest,report:summarizeOperations};return Object.hasOwn(f,input.kind)?{...f[input.kind](input.payload),externalAction:false}:{status:\"Unknown demonstration\",externalAction:false};}\nconst p=$input.first().json.body;return [{json:dispatch(p)}];"
+      },
+      "id": "84d04e90-6594-49c8-8671-c9e5502672e3",
+      "name": "Validate and propose",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        250,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "7d1df1ad-c289-4983-a97f-3db58663f10d",
+      "name": "Return draft",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        500,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Authenticated Webhook": {
+      "main": [
+        [
+          {
+            "node": "Validate and propose",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate and propose": {
+      "main": [
+        [
+          {
+            "node": "Return draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Africa/Lagos",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false
+  },
+  "pinData": {}
+}

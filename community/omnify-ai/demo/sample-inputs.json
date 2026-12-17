@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "lead",
+    "payload": {
+      "business": "Sample Studio",
+      "service": "Workflow automation",
+      "budget": 500000,
+      "consent": true
+    }
+  },
+  {
+    "kind": "support",
+    "payload": {
+      "category": "Billing",
+      "description": "Fictional invoice question",
+      "urgent": false,
+      "consent": true
+    }
+  },
+  {
+    "kind": "report",
+    "payload": {
+      "received": 20,
+      "closed": 15,
+      "overdue": 2,
+      "minutesBefore": 15,
+      "minutesAfter": 5
+    }
+  }
+]

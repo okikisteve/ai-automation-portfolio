@@ -8,6 +8,10 @@ I design practical, auditable automation workflows that help businesses capture 
 
 **Based in Lagos, Nigeria | Open to global remote and contract opportunities**
 
+## AI Video Production & Creative Media
+
+**[Explore the creative media portfolio](creative-media-portfolio/README.md)** — fashion runway and commercial advertising projects (creator-reported; public video links pending), entertainment portfolio websites, published fashion graphics, creative writing and AI-assisted production. Tools used include Runway, Google Veo 3, HeyGen and Higgsfield.
+
 ## Verified Technical Evidence
 
 **55 automated JavaScript tests previously verified across four public demo suites**, covering input validation, agent-action safety, incident priority/routing, and webhook retry decisions. [View the successful GitHub Actions run (21 November 2026)](https://github.com/okikisteve/ai-automation-portfolio/actions/runs/44909128270).
@@ -126,6 +130,8 @@ The [executive reporting prototype](projects/executive-operations-dashboard.md) 
 
 ## Certificates & Professional Learning
 
+- **AI Security University — Threat Modeling AI Systems:** completion reported 30 November 2026; credential link pending verification.
+
 - **Oxford–UNESCO AI in the Public Sector:** completed orientation and Modules 1–5 learning activities/quizzes in 2026. This does **not** assert that a formal certificate was issued.
 - **IBM short-course certificate:** completion reported; exact course name and credential identifier pending confirmation.
 - **AWS cloud concepts via ExamPro:** self-directed study of SaaS, PaaS, APIs and IoT.
@@ -153,4 +159,4 @@ These are selected project case studies, not downloadable production deployments
 **Location:** Lagos, Nigeria  
 **Interested in:** Global remote automation specialist, AI operations, n8n workflow development, AI evaluation, scriptwriting and creative production contracts.
 
-*Portfolio updated 24 November 2026 — quotation cost-control demo, nine new local tests and storefront release-progress documentation.*
+*Portfolio updated 17 December 2026 — added creative media portfolio and AI security training; previous technical test evidence unchanged.*

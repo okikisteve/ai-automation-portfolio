@@ -20,7 +20,19 @@ My Omnify AI showcase brings together fashion advertising, construction educatio
 | Iyere Projects Limited — foundation of plumbing | Technical education and construction content marketing | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7631223884095737106) |
 | AI-generative storytelling video | Generative AI-assisted narrative video | [Watch on TikTok](https://www.tiktok.com/@omnifyai/video/7643175897947786504) |
 
-The video titles and descriptions above are creator-supplied. The direct links are supplied by the creator; independent playback and availability have not been verified.
+The video titles and descriptions above are creator-supplied. All five direct links are recorded here; independent playback and availability have not been verified. TikTok may restrict browser playback or require its app/sign-in.
+
+### Alternative work samples — no TikTok required
+
+If TikTok does not open in your browser, the following samples are available directly in this public GitHub repository:
+
+- **[View the fashion campaign graphic](../visual-editing-portfolio/images/campaign-layout.jpg)** — a visual composition and branding sample.
+- **[View the visual editing gallery](../visual-editing-portfolio/README.md)** — fashion imagery, layout and visual direction.
+- **[Read original storytelling and video scripts](../creative-writing-portfolio/README.md)** — six creative writing samples.
+
+[![Fashion campaign layout — visual work sample](../visual-editing-portfolio/images/campaign-layout.jpg)](../visual-editing-portfolio/images/campaign-layout.jpg)
+
+These are alternative work samples, not copies of the five TikTok videos. Direct video hosting or YouTube alternatives will require the source media or confirmed alternate links.
 
 ## Selected creative projects
 
